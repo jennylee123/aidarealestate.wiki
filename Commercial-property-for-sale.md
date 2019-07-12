@@ -1,0 +1,5 @@
+Real estate agents jenny lee usually specialize in either [Commercial property for sale](https://www.aidarealestateny.com/) or residential real estate. Either way, they perform different duties, depending on whether they work for the buyer or the seller. Agents who paintings for the seller, additionally referred to as list marketers, advise customers on how to rate the property and put together it for sale, including providing tips on last-minute improvements that can boost the price or encourage speedy offers.
+
+Agents who work for the buyer search for available properties that match the buyer’s and seller price range and wish list. These agents often look at past sales data on comparable properties to help prospective buyers come up with a fair bid.
+
+Agents act as go-between for the principal parties, carrying offers and counter-offers and other questions back and forth. Once a bid is accepted, agents on both sides often continue to work, helping their clients through the paperwork, conveying communications, advising on inspections and moving, and generally shepherding the deal through to closing.
